@@ -8,7 +8,7 @@ plugins {
 }
 
 // Название проекта SHADOW TG
-rootProject.name = 'SHADOW-TG'
+rootProject.name = 'Akva'
 
 include ':TMessagesProj'
 include ':TMessagesProj_App'
